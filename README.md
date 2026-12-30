@@ -1,26 +1,11 @@
-# Hi there! 👋 I'm M'Hamed El Bah
 
-Full-stack engineer based in Nouakchott, Mauritania — building production fintech systems by day and open-source projects by night.
 
-Currently working at **Next Technology**, contributing to digital banking platforms serving 1M+ end users and 20+ financial institutions across Mauritania.
+I'm M'Hamed Babah, a software engineer in Nouakchott, Mauritania.
 
-Open to **remote opportunities**.
+I currently work at Next Technology, a fintech company serving 20+ financial institutions and 1M+ users.
 
----
+I like building products for underserved markets. I founded 0déchets, a civic waste-reporting app for Mauritanian cities.
 
-## 🛠️ Stack
+Let's connect!
 
-```
-Backend   → Django REST Framework, FastAPI, Node.js
-Frontend  → React, Next.js, TypeScript, Tailwind CSS
-Databases → PostgreSQL, MongoDB, Redis
-Cloud     → Docker, Google Cloud Run, Vercel, Supabase
-```
-
----
-
-## 📫 Let's connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mhamed-elbah-6a954b211)
-
-📧 mhamed.bbh01@gmail.com
+[LinkedIn](https://www.linkedin.com/in/mhamedelbah/) · [Email](mailto:mhamed.bbh01@gmail.com)
